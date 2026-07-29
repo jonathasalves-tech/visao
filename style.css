@@ -1,0 +1,95 @@
+/* Variáveis para controle de tema e escala */
+:root {
+  --bg-color: #f4f6f8;
+  --text-color: #1a1a1a;
+  --card-bg: #ffffff;
+  --primary-color: #0056b3;
+  --primary-text: #ffffff;
+  --border-color: #cccccc;
+  --font-scale: 100%;
+}
+
+/* Modo Alto Contraste */
+body.high-contrast {
+  --bg-color: #000000;
+  --text-color: #ffff00; /* Amarelo no preto garante excelente legibilidade */
+  --card-bg: #121212;
+  --primary-color: #ffff00;
+  --primary-text: #000000;
+  --border-color: #ffff00;
+}
+
+html {
+  font-size: var(--font-scale);
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  line-height: 1.6;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* Destaque visual essencial para navegadores de teclado */
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid #ff9900;
+  outline-offset: 2px;
+}
+
+/* Estilo da Barra de Acessibilidade */
+.accessibility-bar {
+  background-color: #222222;
+  padding: 10px 20px;
+}
+
+.accessibility-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.accessibility-list button {
+  background: #ffffff;
+  color: #000000;
+  border: 1px solid var(--border-color);
+  padding: 8px 12px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+body.high-contrast .accessibility-list button {
+  background: #ffff00;
+  color: #000000;
+}
+
+/* Conteúdo Principal */
+main {
+  padding: 40px 20px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.card {
+  background-color: var(--card-bg);
+  border: 2px solid var(--border-color);
+  padding: 24px;
+  border-radius: 8px;
+}
+
+.primary-btn {
+  background-color: var(--primary-color);
+  color: var(--primary-text);
+  border: none;
+  padding: 12px 20px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 4px;
+}
