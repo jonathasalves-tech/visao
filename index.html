@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projeto Acessibilidade Visual</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header role="banner">
+    <nav aria-label="Menu de Acessibilidade" class="accessibility-bar">
+      <ul class="accessibility-list">
+        <li>
+          <button id="btn-increase-font" aria-label="Aumentar o tamanho do texto">A+</button>
+        </li>
+        <li>
+          <button id="btn-reset-font" aria-label="Restaurar o tamanho do texto padrão">A</button>
+        </li>
+        <li>
+          <button id="btn-decrease-font" aria-label="Diminuir o tamanho do texto">A-</button>
+        </li>
+        <li>
+          <button id="btn-contrast" aria-label="Alternar modo de alto contraste" aria-pressed="false">
+            🌓 Alto Contraste
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content" tabIndex="-1">
+    <section class="card">
+      <h1>Inclusão e Acessibilidade Web</h1>
+      <p>
+        Garantir a acessibilidade na web significa permitir que qualquer pessoa, independentemente de suas limitações visuais ou motoras, consiga navegar e consumir conteúdo de forma autônoma.
+      </p>
+      <button class="primary-btn">Saiba Mais</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
